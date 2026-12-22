@@ -1,0 +1,16 @@
+{
+	"name": "ADF-spotifypro",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "2bd01d68-b0f9-4c38-bbfa-60612981584d",
+		"tenantId": "c7dd88d6-c77b-43b0-adeb-677a5d4ec367"
+	}
+}

@@ -1,0 +1,41 @@
+{
+	"name": "DS_parquet_dynamic",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_datalake",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"par_container": {
+				"type": "string"
+			},
+			"par_folder": {
+				"type": "string"
+			},
+			"par_file": {
+				"type": "string"
+			}
+		},
+		"annotations": [],
+		"type": "Parquet",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": {
+					"value": "@dataset().par_file",
+					"type": "Expression"
+				},
+				"folderPath": {
+					"value": "@dataset().par_folder",
+					"type": "Expression"
+				},
+				"fileSystem": {
+					"value": "@dataset().par_container",
+					"type": "Expression"
+				}
+			},
+			"compressionCodec": "snappy"
+		},
+		"schema": []
+	}
+}

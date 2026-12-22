@@ -1,0 +1,29 @@
+
+# Databricks local configuration
+.databricks/
+.bundle/
+
+# Python build artifacts
+build/
+dist/
+__pycache__/
+*.egg-info
+.venv/
+
+# Scratch and experimental work
+scratch/**
+!scratch/README.md
+**/explorations/**
+**/!explorations/README.md
+
+# IDE configuration
+.vscode/
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Python compiled files
+*.pyc
+*.pyo
