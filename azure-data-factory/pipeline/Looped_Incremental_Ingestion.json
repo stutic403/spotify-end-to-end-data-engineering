@@ -308,7 +308,7 @@
 				"userProperties": [],
 				"typeProperties": {
 					"method": "POST",
-					"url": "<LOGIC_APP_CALLBACK_URL>",
+					"url": "<SET_LOGIC_APP_CALLBACK_URL_IN_AZURE_DATA_FACTORY>",
 					"body": {
 						"value": "{\n    \"pipeline_name\" : \"@{pipeline().Pipeline}\",\n    \"pipeline_runID\" : \"@{pipeline().RunId}\"\n}",
 						"type": "Expression"
